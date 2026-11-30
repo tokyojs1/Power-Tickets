@@ -1,0 +1,19 @@
+{
+  "name": "power-tickets",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "POWER TICKETS Developed by Power Development",
+  "engines": {
+    "node": "^22.22.0 || ^24.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "discord.js": "14.27.0",
+    "dotenv": "^17.2.3",
+    "pino": "^10.1.0",
+    "zod": "^4.1.12"
+  }
+}
